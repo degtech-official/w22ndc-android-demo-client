@@ -1,8 +1,8 @@
 # <img src="docs/chassis-mark.png" width="48" height="48" alt=""> W22NDC для Android
 
-Версия 0.0.41-00 для Android 8.0 (API 26) и новее. При запуске клиент выбирает `https://w22ndc.sknt.ru`, если в настройках нет собственного HTTPS-сервера. При обновлении устаревший адрес `degtech.sknt.ru:18080` заменяется публичным. Чтобы вернуться к публичному серверу, очистите поле адреса в настройках.
+Версия 0.0.42-00 для Android 8.0 (API 26) и новее. При запуске клиент выбирает `https://w22ndc.sknt.ru`, если в настройках нет собственного HTTPS-сервера. При обновлении устаревший адрес `degtech.sknt.ru:18080` заменяется публичным. Чтобы вернуться к публичному серверу, очистите поле адреса в настройках.
 
-Выпуск `versionCode 64` совместим с сервером 0.0.41. [Скачать APK](https://github.com/degtech-official/w22ndc-android-demo-client/releases/download/v0.0.41-00/w22ndc-android-0.0.41-00.apk) · [Скачать AAB](https://github.com/degtech-official/w22ndc-android-demo-client/releases/download/v0.0.41-00/w22ndc-android-0.0.41-00.aab) · [Выпуск 0.0.41-00](https://github.com/degtech-official/w22ndc-android-demo-client/releases/tag/v0.0.41-00)
+Выпуск `versionCode 65` совместим с сервером 0.0.42. [Скачать APK](https://github.com/degtech-official/w22ndc-android-demo-client/releases/download/v0.0.42-00/w22ndc-android-0.0.42-00.apk) · [Скачать AAB](https://github.com/degtech-official/w22ndc-android-demo-client/releases/download/v0.0.42-00/w22ndc-android-0.0.42-00.aab) · [Выпуск 0.0.42-00](https://github.com/degtech-official/w22ndc-android-demo-client/releases/tag/v0.0.42-00)
 
 На карте видны поворот орудия и выстрел во время движения. В карточке своей машины можно следить за несколькими одновременными приказами. Обновлены крепления, решётчатая защита корпуса и цех с двумя местами для машин L. В кампании осталось шесть миссий. Удалены модули съёмки и отладочный обзор.
 
@@ -24,7 +24,7 @@
 
 | Файл | SHA-256 |
 | --- | --- |
-| APK | `a49aa87fb809fbf49ec5fdffc9d4045fd2462306a55a2bc98cf00e4af0ed6b2f` |
-| AAB | `c57adb59978e9c6acd8c04a90e1f554b28bfe40496e7d6c9556fa8cef673c2d4` |
+| APK | `c3c8f210d9c2783bae90f4fbd5dad6cfcf097eae88d9b7b9662a2da8bbea1de2` |
+| AAB | `16d77a996aceac5aa13dd11f35f319627b42d467fb8492a950eb87c9e0d5fbb6` |
 
-[Код и скрипт сборки](https://github.com/degtech-official/w22ndc-demo-client/tree/v0.0.41-00) · [Визуальный гайд](https://github.com/degtech-official/w22ndc-demo-client/blob/v0.0.41-00/docs/visual-style.md) · [MCP](https://w22ndc.sknt.ru/mcp/)
+[Код и скрипт сборки](https://github.com/degtech-official/w22ndc-demo-client/tree/v0.0.42-00) · [Визуальный гайд](https://github.com/degtech-official/w22ndc-demo-client/blob/v0.0.42-00/docs/visual-style.md) · [MCP](https://w22ndc.sknt.ru/mcp/)
