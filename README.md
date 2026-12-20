@@ -1,8 +1,10 @@
 # <img src="docs/chassis-mark.png" width="48" height="48" alt=""> W22NDC для Android
 
-Версия 0.0.43-01 для Android 8.0 (API 26) и новее. При запуске клиент выбирает `https://w22ndc.sknt.ru`, если в настройках нет собственного HTTPS-сервера. При обновлении устаревший адрес `degtech.sknt.ru:18080` заменяется публичным. Чтобы вернуться к публичному серверу, очистите поле адреса в настройках.
+Версия 0.0.44-00 для Android 8.0 (API 26) и новее. При запуске клиент выбирает `https://w22ndc.sknt.ru`, если в настройках нет собственного HTTPS-сервера. При обновлении устаревший адрес `degtech.sknt.ru:18080` заменяется публичным. Чтобы вернуться к публичному серверу, очистите поле адреса в настройках.
 
-Выпуск `versionCode 67` совместим с сервером 0.0.43. [Скачать APK](https://github.com/degtech-official/w22ndc-android-demo-client/releases/download/v0.0.43-01/w22ndc-android-0.0.43-01.apk) · [Скачать AAB](https://github.com/degtech-official/w22ndc-android-demo-client/releases/download/v0.0.43-01/w22ndc-android-0.0.43-01.aab) · [Выпуск 0.0.43-01](https://github.com/degtech-official/w22ndc-android-demo-client/releases/tag/v0.0.43-01)
+Выпуск `versionCode 68` совместим с сервером 0.0.44. [Скачать APK](https://github.com/degtech-official/w22ndc-android-demo-client/releases/download/v0.0.44-00/w22ndc-android-0.0.44-00.apk) · [Скачать AAB](https://github.com/degtech-official/w22ndc-android-demo-client/releases/download/v0.0.44-00/w22ndc-android-0.0.44-00.aab) · [Выпуск 0.0.44-00](https://github.com/degtech-official/w22ndc-android-demo-client/releases/tag/v0.0.44-00)
+
+Первая линия цеха стоит рядом с центром. Дополнительные места появляются со стороны края карты. У ворот видно направление выезда каждой машины.
 
 У гусеничных машин подняли электромоторы. Турбины разведчиков развёрнуты соплами назад. На карте видны поворот орудия и выстрел во время движения. В карточке своей машины можно следить за несколькими одновременными приказами. Обновлены крепления, решётчатая защита корпуса и цех с отдельными воротами и местом L для каждой линии. В кампании осталось шесть миссий. Удалены модули съёмки и отладочный обзор.
 
@@ -24,7 +26,7 @@
 
 | Файл | SHA-256 |
 | --- | --- |
-| APK | `68a12d50674a8fc3124e6904e3b8562053bab92f9583c476f970e1c2af05d029` |
-| AAB | `1fdfdbfd32ca388a53505065b8ca231c5aa33c48c3801a2aedf561b3a3c3b50b` |
+| APK | `a11dd902767232bb4a7a823fe5960af305e61aab77068d2734b32bb47bdb864c` |
+| AAB | `50503e3f22ba04049d44c8c716e8634e2cbc5db26ca4ecc825fc414b63fc53fe` |
 
-[Код и скрипт сборки](https://github.com/degtech-official/w22ndc-demo-client/tree/v0.0.43-01) · [Визуальный гайд](https://github.com/degtech-official/w22ndc-demo-client/blob/v0.0.43-01/docs/visual-style.md) · [MCP](https://w22ndc.sknt.ru/mcp/)
+[Код и скрипт сборки](https://github.com/degtech-official/w22ndc-demo-client/tree/v0.0.44-00) · [Визуальный гайд](https://github.com/degtech-official/w22ndc-demo-client/blob/v0.0.44-00/docs/visual-style.md) · [MCP](https://w22ndc.sknt.ru/mcp/)
