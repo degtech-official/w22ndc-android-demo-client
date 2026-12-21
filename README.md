@@ -1,10 +1,10 @@
 # <img src="docs/chassis-mark.png" width="48" height="48" alt=""> W22NDC для Android
 
-Версия 0.0.46-00 для Android 8.0 (API 26) и новее. При запуске клиент выбирает `https://w22ndc.sknt.ru`, если в настройках нет собственного HTTPS-сервера. При обновлении устаревший адрес `degtech.sknt.ru:18080` заменяется публичным. Чтобы вернуться к публичному серверу, очистите поле адреса в настройках.
+Версия 0.0.47-00 для Android 8.0 (API 26) и новее. При запуске клиент выбирает `https://w22ndc.sknt.ru`, если в настройках нет собственного HTTPS-сервера. При обновлении устаревший адрес `degtech.sknt.ru:18080` заменяется публичным. Чтобы вернуться к публичному серверу, очистите поле адреса в настройках.
 
-Выпуск `versionCode 70` совместим с сервером 0.0.46. [Скачать APK](https://github.com/degtech-official/w22ndc-android-demo-client/releases/download/v0.0.46-00/w22ndc-android-0.0.46-00.apk) · [Скачать AAB](https://github.com/degtech-official/w22ndc-android-demo-client/releases/download/v0.0.46-00/w22ndc-android-0.0.46-00.aab) · [Выпуск 0.0.46-00](https://github.com/degtech-official/w22ndc-android-demo-client/releases/tag/v0.0.46-00)
+Выпуск `versionCode 71` совместим с сервером 0.0.47. [Скачать APK](https://github.com/degtech-official/w22ndc-android-demo-client/releases/download/v0.0.47-00/w22ndc-android-0.0.47-00.apk) · [Скачать AAB](https://github.com/degtech-official/w22ndc-android-demo-client/releases/download/v0.0.47-00/w22ndc-android-0.0.47-00.aab) · [Выпуск 0.0.47-00](https://github.com/degtech-official/w22ndc-android-demo-client/releases/tag/v0.0.47-00)
 
-На карте виден перенос груза краном. Карточка сборщика показывает ожидание и разгрузку. Встроенный клиент загружает модули производства, карты и распознавания QR из пакета приложения.
+У цеха сборщик оставляет тележки. Сервисные дроны забирают сначала груз из кузова. В поле тележки можно отцепить одной командой.
 
 В полном лёгком магазине 36 выстрелов, в среднем 30, в бронебойном 21, в тяжёлом 24, у ПВО 42, у артиллерии 6. Прежняя масса полного магазина сохранена. Урон зависит от состояния орудия в момент выстрела. Случайных промахов нет. Дальность, препятствия и обзор по-прежнему важны.
 
@@ -33,4 +33,4 @@
 | APK | `eed5c8fcd6c88f3fe3cbdc0288c41cca234c45f6217a0fc60df3b1713caabf13` |
 | AAB | `d2d22714ae630ed4ae47bc0c9fb5da6739be610e13e699e511eb5591fe0b23c7` |
 
-[Код и скрипт сборки](https://github.com/degtech-official/w22ndc-demo-client/tree/v0.0.46-00) · [Визуальный гайд](https://github.com/degtech-official/w22ndc-demo-client/blob/v0.0.46-00/docs/visual-style.md) · [MCP](https://w22ndc.sknt.ru/mcp/)
+[Код и скрипт сборки](https://github.com/degtech-official/w22ndc-demo-client/tree/v0.0.47-00) · [Визуальный гайд](https://github.com/degtech-official/w22ndc-demo-client/blob/v0.0.47-00/docs/visual-style.md) · [MCP](https://w22ndc.sknt.ru/mcp/)
